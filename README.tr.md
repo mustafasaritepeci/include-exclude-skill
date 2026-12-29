@@ -1,6 +1,6 @@
 # include-exclude
 
-**Yapay zekâ destekli, insan denetimli literatür taraması için bir Claude becerisi.** [English](README.md)
+**Yapay zekâ destekli, insan denetimli literatür taraması için bir yapay zekâ becerisi.** [English](README.md)
 
 `include-exclude`, Web of Science, Scopus, PubMed, ERIC ve benzeri veri tabanlarından indirdiğiniz kayıtları yazılı bir eleme protokolünden analize hazır nihai veri setine kadar taşır. Model karar önerir, kararı insan verir, bütün sayımı betikler yapar.
 
@@ -27,13 +27,16 @@ Beceri şu çalışma kapsamında geliştirilmiştir:
 
 ## Kurulum
 
-**Claude (web ya da masaüstü).** [Son sürümden](../../releases/latest) `include-exclude.skill` dosyasını indirip Claude ayarlarından beceri olarak yükleyin. Kod çalıştırma açık olmalıdır.
+Beceri bir yönerge dosyasından (`SKILL.md`), başvuru belgelerinden ve Python betiklerinden oluşur. ChatGPT, Claude, Gemini ve dosya okuyup kod çalıştırabilen diğer dil modellerinde kullanılabilir.
 
-**Claude Code.** `include-exclude/` klasörünü `~/.claude/skills/` içine kopyalayın ve `pip install -r include-exclude/requirements.txt` komutunu çalıştırın.
+1. [Son sürümden](../../releases/latest) `include-exclude.skill` dosyasını indirin. Dosya bir ZIP arşividir; platformunuz `.zip` isterse uzantısını değiştirin.
+2. Platform beceri (skill) yüklemeyi destekliyorsa dosyayı beceri olarak yükleyin. Desteklemiyorsa dosyayı sohbete ekleyin ve modelden `SKILL.md` içindeki yönergeleri izlemesini isteyin.
+
+Kod çalıştırma açık olmalıdır. Gerekli Python paketleri `include-exclude/requirements.txt` dosyasındadır. Betikler tek başına da çalıştırılabilir (Python 3.9+).
 
 ## Kullanım
 
-Claude'a çalışmanızın başlığını, amacını, araştırma sorularını ve arama dizelerini verin, indirdiğiniz dosyaları ekleyin:
+Modele çalışmanızın başlığını, amacını, araştırma sorularını ve arama dizelerini verin, indirdiğiniz dosyaları ekleyin:
 
 > include-exclude becerisini kullan. Başlık, amaç, araştırma soruları ve arama dizelerim aşağıda. Önce protokolü hazırla; ekteki dosyaları ben onayladıktan sonra tara.
 

@@ -1,6 +1,6 @@
 # include-exclude
 
-**A Claude skill for AI-assisted, human-verified literature screening.** [Türkçe](README.tr.md)
+**An AI skill for AI-assisted, human-verified literature screening.** [Türkçe](README.tr.md)
 
 `include-exclude` takes the records you export from Web of Science, Scopus, PubMed, ERIC and similar databases and carries them from a written screening protocol to a final, analysis-ready dataset. The model proposes decisions; people make them; scripts do all the counting.
 
@@ -27,19 +27,16 @@ Its data file can be used as the input of the companion analysis skill, [`biblio
 
 ## Install
 
-**Claude (web or desktop app).** Download `include-exclude.skill` from the [latest release](../../releases/latest) and upload it as a skill in Claude's settings. Code execution must be enabled.
+The skill consists of an instruction file (`SKILL.md`), reference documents and Python scripts. It can be used in ChatGPT, Claude, Gemini and other language models that can read files and run code.
 
-**Claude Code.**
+1. Download `include-exclude.skill` from the [latest release](../../releases/latest). It is a ZIP archive; if your platform asks for a `.zip` file, change the extension.
+2. If the platform supports skills, upload the file as a skill. If it does not, attach the file to a conversation and ask the model to follow the instructions in `SKILL.md`.
 
-```bash
-git clone https://github.com/mustafasaritepeci/include-exclude-skill.git
-cp -r include-exclude-skill/include-exclude ~/.claude/skills/
-pip install -r include-exclude-skill/include-exclude/requirements.txt
-```
+Code execution must be enabled. The required Python packages are listed in `include-exclude/requirements.txt`. The scripts can also be run on their own (Python 3.9+).
 
 ## Use
 
-Give Claude the title, aim, research questions and search strings of your study and attach the exported files:
+Give the model the title, aim, research questions and search strings of your study and attach the exported files:
 
 > Use include-exclude. Here are my title, aim, research questions and search strings. Draft the protocol first; I will approve it before you screen the attached files.
 
