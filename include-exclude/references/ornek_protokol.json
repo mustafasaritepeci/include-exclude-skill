@@ -1,0 +1,177 @@
+{
+  "surum": "1.0",
+  "tarih": "2026-10-20",
+  "baslik": "Üretken yapay zekânın K-12 okuma-yazma eğitiminde kullanımı: sistematik derleme",
+  "amac": "K-12 düzeyinde üretken yapay zekânın okuma-yazma öğretiminde nasıl ve hangi sonuçlarla kullanıldığını belirlemek.",
+  "calisma_turu": "Sistematik derleme",
+  "raporlama_kilavuzu": "PRISMA 2020",
+  "cerceve": "PICOS",
+  "arama": [
+    {
+      "veritabani": "Web of Science",
+      "dize": "TS=((\"generative AI\" OR ChatGPT OR \"large language model*\") AND (reading OR writing OR literacy) AND (K-12 OR \"primary school\" OR \"secondary school\"))",
+      "tarih": "2026-10-20",
+      "alanlar": "TS",
+      "filtreler": "2022-2026"
+    }
+  ],
+  "kavram_bloklari": [
+    {
+      "blok": "Teknoloji",
+      "terimler": "generative AI, ChatGPT, large language model",
+      "bilesen": "I",
+      "gurultu": "Yazım aracı olarak anılan ama uygulanmayan ÜYZ"
+    }
+  ],
+  "arastirma_sorulari": [
+    {
+      "kod": "AS1",
+      "soru": "ÜYZ okuma-yazma öğretiminde hangi amaçlarla kullanılmıştır?",
+      "olcutler": [
+        "D1",
+        "D2",
+        "D4",
+        "D5"
+      ]
+    },
+    {
+      "kod": "AS2",
+      "soru": "Öğrenci çıktıları nelerdir?",
+      "olcutler": [
+        "D3",
+        "D4",
+        "D5",
+        "D6"
+      ]
+    }
+  ],
+  "olcutler": [
+    {
+      "kod": "D1",
+      "bilesen": "Belge türü",
+      "dahil": "Hakemli dergi makalesi",
+      "haric": "Derleme, bildiri, kitap",
+      "belirsiz": "Tür meta veride yok",
+      "sinir_ornegi": "Erken görünüm makale → Dahil",
+      "asama": "otomatik",
+      "kural": {
+        "alan": "belge_turu",
+        "izinli": [
+          "article"
+        ]
+      }
+    },
+    {
+      "kod": "D2",
+      "bilesen": "Dil",
+      "dahil": "İngilizce ya da Türkçe",
+      "haric": "Diğer diller",
+      "belirsiz": "Dil meta veride yok",
+      "asama": "otomatik",
+      "kural": {
+        "alan": "dil",
+        "izinli": [
+          "english",
+          "turkish"
+        ]
+      }
+    },
+    {
+      "kod": "D3",
+      "bilesen": "Desen (S)",
+      "dahil": "Birincil ampirik",
+      "haric": "Kuramsal, görüş, derleme",
+      "belirsiz": "Desen özette yok",
+      "asama": "baslik_ozet"
+    },
+    {
+      "kod": "D4",
+      "bilesen": "Katılımcı (P)",
+      "dahil": "K-12 öğrencileri ya da öğretmenleri",
+      "haric": "Yükseköğretim, yetişkin",
+      "belirsiz": "Düzey belirtilmemiş",
+      "asama": "baslik_ozet"
+    },
+    {
+      "kod": "D5",
+      "bilesen": "Müdahale (I)",
+      "dahil": "ÜYZ okuma/yazma amacıyla kullanılmış",
+      "haric": "ÜYZ dışı yapay zekâ",
+      "belirsiz": "Aracın türü belirsiz",
+      "asama": "baslik_ozet"
+    },
+    {
+      "kod": "D6",
+      "bilesen": "Çıktı (O)",
+      "dahil": "Okuma/yazma performansı, süreci ya da algısı",
+      "haric": "Yalnız kelime edinimi",
+      "belirsiz": "Çıktı özette yok",
+      "asama": "tam_metin"
+    }
+  ],
+  "haric_kodlari": [
+    {
+      "sira": 1,
+      "kod": "H1",
+      "ad": "Belge türü uygun değil",
+      "olcut": "D1",
+      "otomatik": true
+    },
+    {
+      "sira": 2,
+      "kod": "H2",
+      "ad": "Dil uygun değil",
+      "olcut": "D2",
+      "otomatik": true
+    },
+    {
+      "sira": 3,
+      "kod": "H3",
+      "ad": "Birincil ampirik çalışma değil",
+      "olcut": "D3",
+      "otomatik": false
+    },
+    {
+      "sira": 4,
+      "kod": "H4",
+      "ad": "Katılımcı kapsam dışı",
+      "olcut": "D4",
+      "otomatik": false
+    },
+    {
+      "sira": 5,
+      "kod": "H5",
+      "ad": "Müdahale kapsam dışı",
+      "olcut": "D5",
+      "otomatik": false
+    },
+    {
+      "sira": 6,
+      "kod": "H6",
+      "ad": "Çıktı kapsam dışı",
+      "olcut": "D6",
+      "otomatik": false
+    }
+  ],
+  "mukerrer": {
+    "bulanik_esik": 0.93,
+    "yil_toleransi": 1,
+    "oncelik": [
+      "Web of Science",
+      "Scopus",
+      "ERIC"
+    ],
+    "surum_kurali": "Bildiri ve dergi sürümü mükerrer sayılmaz; insan kararına gider"
+  },
+  "tam_metin_asamasi": true,
+  "meta_analiz": false,
+  "insan_denetimi": {
+    "zorunlu": "Belirsiz, düşük güvenli, sınırdaki kararlar ve olası mükerrerler",
+    "denetim_orneklemi": 50,
+    "kor_kodlama_orani": 0.2
+  },
+  "kalibrasyon": {
+    "pilot_n": 30,
+    "kappa_hedef": 0.8
+  }
+}
