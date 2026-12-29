@@ -1,6 +1,6 @@
 # include-exclude
 
-**Yapay zekâ destekli, insan denetimli literatür taraması için bir yapay zekâ becerisi.** [English](README.md)
+**Yapay zekâ destekli, insan denetimli literatür taraması için bir dil modeli becerisi.** [English](README.md)
 
 `include-exclude`, Web of Science, Scopus, PubMed, ERIC ve benzeri veri tabanlarından indirdiğiniz kayıtları yazılı bir eleme protokolünden analize hazır nihai veri setine kadar taşır. Model karar önerir, kararı insan verir, bütün sayımı betikler yapar.
 

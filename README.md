@@ -1,6 +1,6 @@
 # include-exclude
 
-**An AI skill for AI-assisted, human-verified literature screening.** [Türkçe](README.tr.md)
+**A language model skill for AI-assisted, human-verified literature screening.** [Türkçe](README.tr.md)
 
 `include-exclude` takes the records you export from Web of Science, Scopus, PubMed, ERIC and similar databases and carries them from a written screening protocol to a final, analysis-ready dataset. The model proposes decisions; people make them; scripts do all the counting.
 
